@@ -18,7 +18,7 @@ export function Footer() {
             className="h-16 w-auto rounded-btn bg-white px-3 py-2"
           />
           <p className="mt-4 text-sm leading-relaxed text-slate-300">
-            Projekty i nadzór sieci sanitarnych na Kujawach i Pomorzu, od formalności po realizację.
+            Projekty i nadzór sieci sanitarnych, od formalności po realizację.
           </p>
         </div>
 
@@ -56,19 +56,23 @@ export function Footer() {
             </li>
             <li className="flex items-start gap-2">
               <MapPin className="mt-0.5 h-4 w-4 shrink-0" strokeWidth={1.75} aria-hidden="true" />
-              <span>{firma.adres.pelny}</span>
+              <span>
+                {firma.adres.ulica},
+                <br />
+                {firma.adres.kodPocztowy} {firma.adres.miasto}
+              </span>
             </li>
           </ul>
         </div>
 
         <div>
           <h3 className="text-sm font-semibold uppercase tracking-wider text-slate-300">
-            Obszar działania
+            Zasięg działania
           </h3>
           <p className="mt-4 text-sm leading-relaxed text-slate-200">
-            Powiaty: {firma.powiaty.join(", ")}
+            Przyjmuję zlecenia z całej Polski.
             <br />
-            Województwa: {firma.wojewodztwa.join(", ")}
+            Gminy, zakłady komunalne i inwestorzy prywatni.
           </p>
         </div>
       </Container>
