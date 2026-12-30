@@ -10,11 +10,11 @@ const zdjecie = (numer: number) =>
 export const galeria: GrupaGalerii[] = [
   {
     tytul: "Sieci wodociągowe",
-    obrazy: [37, 34, 35, 18, 36].map(zdjecie),
+    obrazy: [37, 34, 35, 18].map(zdjecie),
   },
   {
     tytul: "Kanalizacja i przepompownie",
-    obrazy: [12, 19, 20, 11, 30, 31, 9, 32, 15].map(zdjecie),
+    obrazy: [12, 19, 20, 11, 30, 31, 9, 32, 15, 36].map(zdjecie),
   },
   {
     tytul: "Zbiorniki retencyjne",
