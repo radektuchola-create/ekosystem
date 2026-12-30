@@ -30,15 +30,11 @@ export const realizacje: Realizacja[] = [
     opis: "Budowa piaskownika oraz układu dwóch separatorów podczyszczających wody opadowe przed zrzutem do rzeki Fryba.",
   },
   {
-    slug: "chelmno-siec-deszczowa-zbiornik-retencyjny",
-    obrazy: [
-      "/images/realizacje/chelmno-retencja-1.jpg",
-      "/images/realizacje/chelmno-retencja-2.jpg",
-      "/images/realizacje/chelmno-retencja-3.jpg",
-    ],
-    tytul: "Sieć kanalizacji deszczowej oraz zbiornik retencyjny",
-    kategoria: "Kanalizacja deszczowa",
-    opis: "Budowa sieci kanalizacji deszczowej wraz z wielkogabarytowym zbiornikiem retencyjnym na terenie Chełmna.",
+    slug: "siec-wodociagowa",
+    obrazy: ["/images/galeria/galeria-18.jpg"],
+    tytul: "Sieć wodociągowa z armaturą",
+    kategoria: "Sieci wodociągowe",
+    opis: "Montaż sieci wodociągowej z armaturą w wykopie.",
   },
   {
     slug: "suw-sliwice",
@@ -60,5 +56,16 @@ export const realizacje: Realizacja[] = [
     tytul: "Przebudowa sieci w Tucholi",
     kategoria: "Kanalizacja sanitarna",
     opis: "Przebudowa sieci sanitarnej na terenie miasta Tuchola, prowadzona wraz z nadzorem nad robotami ziemnymi i montażowymi.",
+  },
+  {
+    slug: "chelmno-siec-deszczowa-zbiornik-retencyjny",
+    obrazy: [
+      "/images/realizacje/chelmno-retencja-1.jpg",
+      "/images/realizacje/chelmno-retencja-2.jpg",
+      "/images/realizacje/chelmno-retencja-3.jpg",
+    ],
+    tytul: "Sieć kanalizacji deszczowej oraz zbiornik retencyjny",
+    kategoria: "Kanalizacja deszczowa",
+    opis: "Budowa sieci kanalizacji deszczowej wraz z wielkogabarytowym zbiornikiem retencyjnym na terenie Chełmna.",
   },
 ];

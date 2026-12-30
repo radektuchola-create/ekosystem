@@ -22,7 +22,7 @@ export default function OMniePage() {
         <Container className="grid gap-12 lg:grid-cols-[320px_1fr] lg:items-center">
           <div className="relative mx-auto aspect-square w-64 overflow-hidden rounded-card bg-navy-900 lg:w-full">
             <Image
-              src="/images/o-mnie/radoslaw-ryl.jpg"
+              src="/images/o-mnie/radoslaw-ryl-2026.jpg"
               alt={firma.wlasciciel}
               fill
               sizes="(min-width: 1024px) 320px, 256px"

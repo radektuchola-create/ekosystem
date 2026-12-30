@@ -10,11 +10,12 @@ export function Footer() {
       <Container className="grid gap-10 py-16 sm:grid-cols-2 lg:grid-cols-4">
         <div>
           <Image
-            src="/logo/eko-system-logo.png"
+            src="/logo/eko-system-logo-2026.png"
             alt={firma.nazwaPelna}
-            width={168}
-            height={96}
-            className="h-10 w-auto rounded-btn bg-white p-1.5"
+            width={900}
+            height={292}
+            sizes="220px"
+            className="h-16 w-auto rounded-btn bg-white px-3 py-2"
           />
           <p className="mt-4 text-sm leading-relaxed text-slate-300">
             Projekty i nadzór sieci sanitarnych na Kujawach i Pomorzu, od formalności po realizację.

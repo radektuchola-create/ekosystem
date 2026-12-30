@@ -34,7 +34,7 @@ export default function RealizacjePage() {
 
       <section className="py-20">
         <Container>
-          <Lightbox images={galeria} />
+          <Lightbox grupy={galeria} />
 
           <div className="mt-16 flex flex-col items-center gap-4 rounded-card bg-brand-blue-700 px-8 py-12 text-center text-white">
             <h2 className="text-2xl font-semibold tracking-tight sm:text-3xl">

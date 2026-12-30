@@ -19,12 +19,13 @@ export function Header() {
       <Container className="flex h-20 items-center justify-between">
         <Link href="/" className="flex items-center gap-2" onClick={() => setOpen(false)}>
           <Image
-            src="/logo/eko-system-logo.png"
+            src="/logo/eko-system-logo-2026.png"
             alt={firma.nazwaPelna}
-            width={168}
-            height={96}
+            width={900}
+            height={292}
             priority
-            className="h-11 w-auto"
+            sizes="180px"
+            className="h-14 w-auto"
           />
         </Link>
 

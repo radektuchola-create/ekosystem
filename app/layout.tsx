@@ -48,7 +48,7 @@ const jsonLd = {
   "@context": "https://schema.org",
   "@type": "ProfessionalService",
   name: firma.nazwaPelna,
-  image: `${firma.url}/logo/eko-system-logo.png`,
+  image: `${firma.url}/logo/eko-system-logo-2026.png`,
   telephone: firma.telefon,
   email: firma.email,
   url: firma.url,

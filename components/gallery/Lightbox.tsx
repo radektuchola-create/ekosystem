@@ -4,8 +4,11 @@ import { useEffect, useState } from "react";
 import Image from "next/image";
 import { X, ChevronLeft, ChevronRight } from "lucide-react";
 import { RevealOnScroll } from "@/components/motion/RevealOnScroll";
+import type { GrupaGalerii } from "@/content/galeria";
 
-export function Lightbox({ images }: { images: string[] }) {
+export function Lightbox({ grupy }: { grupy: GrupaGalerii[] }) {
+  // powiększenie przewija wszystkie zdjęcia po kolei, przez kolejne grupy
+  const images = grupy.flatMap((grupa) => grupa.obrazy);
   const [selected, setSelected] = useState<number | null>(null);
 
   useEffect(() => {
@@ -33,27 +36,34 @@ export function Lightbox({ images }: { images: string[] }) {
 
   return (
     <>
-      <RevealOnScroll>
-        <div className="grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-4">
-          {images.map((obraz, i) => (
-            <button
-              key={obraz}
-              type="button"
-              onClick={() => setSelected(i)}
-              aria-label={`Powiększ zdjęcie ${i + 1}`}
-              className="group relative aspect-[4/5] overflow-hidden rounded-card bg-graphite-100 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-blue-600"
-            >
-              <Image
-                src={obraz}
-                alt={`Zdjęcie z realizacji ${i + 1}`}
-                fill
-                sizes="(min-width: 1024px) 25vw, (min-width: 640px) 33vw, 50vw"
-                className="object-cover transition-transform duration-500 group-hover:scale-105"
-              />
-            </button>
-          ))}
-        </div>
-      </RevealOnScroll>
+      <div className="space-y-14">
+        {grupy.map((grupa) => (
+          <RevealOnScroll key={grupa.tytul}>
+            <h2 className="mb-5 text-2xl font-semibold tracking-tight text-graphite-900">
+              {grupa.tytul}
+            </h2>
+            <div className="grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-4">
+              {grupa.obrazy.map((obraz, i) => (
+                <button
+                  key={obraz}
+                  type="button"
+                  onClick={() => setSelected(images.indexOf(obraz))}
+                  aria-label={`Powiększ zdjęcie: ${grupa.tytul}, ${i + 1}`}
+                  className="group relative aspect-[4/5] overflow-hidden rounded-card bg-graphite-100 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-blue-600"
+                >
+                  <Image
+                    src={obraz}
+                    alt={`${grupa.tytul}, zdjęcie ${i + 1}`}
+                    fill
+                    sizes="(min-width: 1024px) 25vw, (min-width: 640px) 33vw, 50vw"
+                    className="object-cover transition-transform duration-500 group-hover:scale-105"
+                  />
+                </button>
+              ))}
+            </div>
+          </RevealOnScroll>
+        ))}
+      </div>
 
       {selected !== null ? (
         <div
