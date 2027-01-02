@@ -1,6 +1,7 @@
 import { Container } from "@/components/ui/Container";
 import { Button } from "@/components/ui/Button";
 import { NetworkPattern } from "@/components/ui/NetworkPattern";
+import { FilmSieci } from "@/components/ui/FilmSieci";
 import { ParallaxLayer } from "@/components/motion/ParallaxLayer";
 import { firma } from "@/content/firma";
 
@@ -15,12 +16,12 @@ export function Hero() {
       </ParallaxLayer>
       <div className="pointer-events-none absolute inset-0 bg-gradient-to-b from-navy-900/40 via-navy-900/70 to-navy-900" />
 
-      <Container className="relative py-14 sm:py-28 lg:py-36">
+      <Container className="relative grid items-center gap-12 py-14 sm:py-28 lg:py-36 xl:grid-cols-[minmax(0,1fr)_minmax(0,1.3fr)] xl:gap-10">
         <div className="wejscie-z-dolu max-w-3xl">
           <p className="mb-4 text-sm font-semibold uppercase tracking-wider text-brand-blue-300">
             {firma.nazwaPelna}
           </p>
-          <h1 className="text-4xl font-semibold leading-tight tracking-tight sm:text-5xl lg:text-6xl">
+          <h1 className="text-4xl font-semibold leading-tight tracking-tight sm:text-5xl lg:text-6xl xl:text-5xl">
             Kompleksowa obsługa <span className="text-brand-blue-300">inwestycji sanitarnych</span>
           </h1>
           <p className="mt-4 text-xl font-medium leading-snug text-slate-100 sm:text-2xl">
@@ -46,6 +47,12 @@ export function Hero() {
             </Button>
           </div>
         </div>
+        <figure className="wejscie-z-dolu w-full max-w-3xl">
+          <FilmSieci />
+          <figcaption className="mt-3 text-sm text-slate-300">
+            Od mapy do działającej sieci
+          </figcaption>
+        </figure>
       </Container>
     </section>
   );

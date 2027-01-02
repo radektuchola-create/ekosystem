@@ -37,15 +37,22 @@ export default function OfertaPage() {
 
       <section className="py-20">
         <Container>
-          <nav aria-label="Spis usług" className="-mx-6 overflow-x-auto px-6 lg:mx-0 lg:px-0">
-            <ul className="flex gap-2 pb-2 lg:flex-wrap">
+          <nav aria-label="Spis usług">
+            <ul className="grid gap-x-10 sm:grid-cols-2 lg:grid-cols-3">
               {uslugi.map((usluga) => (
-                <li key={usluga.slug} className="shrink-0">
+                <li key={usluga.slug} className="border-b border-graphite-100">
                   <a
                     href={`#${usluga.slug}`}
-                    className="block whitespace-nowrap rounded-full border border-graphite-200 bg-white px-4 py-2 text-sm font-medium text-graphite-700 transition-colors hover:border-brand-blue-500 hover:text-brand-blue-700"
+                    className="group flex h-full min-h-14 items-center gap-3 py-3 text-sm font-medium text-graphite-700 transition-colors hover:text-brand-blue-700"
                   >
-                    {usluga.tytul}
+                    <Icon name={usluga.icon} className="h-5 w-5 shrink-0 text-brand-blue-600" />
+                    <span>{usluga.tytul}</span>
+                    <span
+                      aria-hidden="true"
+                      className="ml-auto pl-2 text-graphite-400 transition-transform group-hover:translate-y-0.5 group-hover:text-brand-blue-600"
+                    >
+                      ↓
+                    </span>
                   </a>
                 </li>
               ))}
